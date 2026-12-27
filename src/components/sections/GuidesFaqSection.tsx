@@ -274,7 +274,7 @@ export function GuidesFaqSection({ mode, onNavigate }: GuidesFaqSectionProps) {
 
         <footer className="pt-5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-500">
           <span>
-            Tim Dokumentasi Teknis <strong>Aed Studio Apk | AEDKACRUT</strong>
+            Tim Dokumentasi Teknis <strong>Aed Studio Apk</strong>
           </span>
           <button
             type="button"

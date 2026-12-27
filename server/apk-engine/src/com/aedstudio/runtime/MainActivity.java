@@ -1683,7 +1683,7 @@ public class MainActivity extends Activity {
                    ",\"versionName\":\"" + versionName +
                    "\",\"adsEnabled\":" + enableAds +
                    ",\"universalDownloader\":" + enableUniversalDownloader +
-                   ",\"builder\":\"Aed Studio Apk | AEDKACRUT\"}";
+                   ",\"builder\":\"Aed Studio Apk\"}";
         }
     }
 }

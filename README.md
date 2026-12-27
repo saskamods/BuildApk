@@ -2,7 +2,7 @@
 
 Studio **Web ke APK Android** modern, ringan, dan ramah RAM yang berjalan mandiri di browser menggunakan WebCrypto (`crypto.subtle`). Dilengkapi encoder biner `AndroidManifest.xml` (AXML), `zipalign` 4-byte, Keystore RSA-2048 `.p12`, Target SDK Android terbaru (**Android 17 — API 37**), penandatanganan tiga lapis **APK Signature Scheme v1 + v2 + v3 (`META-INF/AED.RSA`)**, serta opsi ekspor proyek **Kotlin + Gradle** lengkap.
 
-- **Brand**: Aed Studio Apk | AEDKACRUT
+- **Brand**: Aed Studio Apk
 - **Kontak Resmi**: `saskamods@gmail.com`
 - **Lokasi Operasional**: Malangbong, Kabupaten Garut, Jawa Barat, Indonesia
 
@@ -134,4 +134,4 @@ npm run start
 
 ---
 
-© 2026 Aed Studio Apk | All rights reserved
+@ 2026 Aed Studio Creative | All rights reserved *(tahun otomatis mengikuti sistem di dalam aplikasi)*

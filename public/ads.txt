@@ -1,4 +1,4 @@
-# Authorized Digital Sellers (ads.txt) — Aed Studio Apk | AEDKACRUT
+# Authorized Digital Sellers (ads.txt) — Aed Studio Apk
 # Website : https://username.github.io/
 # Contact : saskamods@gmail.com
 # Ganti pub-0000000000000000 di bawah ini dengan Publisher ID Google AdSense resmi Anda (contoh: pub-1234567890123456) setelah verifikasi akun:

@@ -1,5 +1,5 @@
 /**
- * Aed Studio Apk | AEDKACRUT
+ * Aed Studio Apk
  * Browser-Native Android APK Compiler, AXML Encoder, ZipAligner,
  * RSA-2048 X.509v3 / PKCS#12 Keystore Generator & APK Signature Scheme v1 + v2 + v3 Signer.
  *
@@ -1262,7 +1262,7 @@ async function buildV1SignatureFiles(
 ): Promise<Array<{ path: string; data: Uint8Array }>> {
   const mfLines = [
     'Manifest-Version: 1.0',
-    'Created-By: Aed Studio Apk | AEDKACRUT',
+    'Created-By: Aed Studio Apk',
     '',
   ];
   const sfBodyChunks: string[] = [];
@@ -1284,7 +1284,7 @@ async function buildV1SignatureFiles(
 
   const sfHeader =
     'Signature-Version: 1.0\r\n' +
-    'Created-By: Aed Studio Apk | AEDKACRUT\r\n' +
+    'Created-By: Aed Studio Apk\r\n' +
     `SHA-256-Digest-Manifest: ${mfSha}\r\n` +
     'X-Android-APK-Signed: 2, 3\r\n\r\n';
   const aedSf = enc.encode(sfHeader + sfBodyChunks.join(''));
@@ -1670,7 +1670,7 @@ export async function compileSignedApkInBrowser(params: {
       }
     } else {
       const defaultIdx = enc.encode(
-        `<!DOCTYPE html><html><body style="font-family:sans-serif;text-align:center;padding:32px"><h2>${config.appName || 'AedKacrut'}</h2><p>Aed Studio Apk | AEDKACRUT</p></body></html>`
+        `<!DOCTYPE html><html><body style="font-family:sans-serif;text-align:center;padding:32px"><h2>${config.appName || 'AedKacrut'}</h2><p>Aed Studio Apk</p></body></html>`
       );
       apkEntries.push({
         path: 'assets/www/index.html',

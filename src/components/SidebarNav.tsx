@@ -203,7 +203,7 @@ export function SidebarNav({
               Aed Studio Apk
             </a>
             <div className="text-[10px] text-slate-400 truncate">
-              © 2026 Aed Studio Apk | All rights reserved
+              @ {new Date().getFullYear()} Aed Studio Creative | All rights reserved
             </div>
           </div>
         </div>

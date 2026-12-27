@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aed Studio Apk | AEDKACRUT — Direct Native Android APK Compiler & v1+v2+v3 Signer.
+Aed Studio Apk — Direct Native Android APK Compiler & v1+v2+v3 Signer.
 Requires ONLY standard Python 3 + /usr/bin/openssl + precompiled classes.dex & resources_template.arsc.
 """
 
@@ -525,7 +525,7 @@ def compute_v1_signature_files(
     """Generates META-INF/MANIFEST.MF, AED.SF, and AED.RSA (APK Signature Scheme v1)."""
     mf_lines = [
         "Manifest-Version: 1.0",
-        "Created-By: Aed Studio Apk | AEDKACRUT",
+        "Created-By: Aed Studio Apk",
         "",
     ]
     sf_body_chunks = []
@@ -546,7 +546,7 @@ def compute_v1_signature_files(
 
     sf_header = (
         "Signature-Version: 1.0\r\n"
-        "Created-By: Aed Studio Apk | AEDKACRUT\r\n"
+        "Created-By: Aed Studio Apk\r\n"
         f"SHA-256-Digest-Manifest: {mf_sha}\r\n"
         "X-Android-APK-Signed: 2, 3\r\n\r\n"
     )
@@ -848,7 +848,7 @@ def build_apk(payload_json_path: str, output_apk_path: str):
     icons = payload["icons"]  # base64 PNGs: mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi, roundXxxhdpi, playstore512
     offline_html = (
         payload.get("offlineHtml")
-        or "<!doctype html><html><body style='font-family:sans-serif;text-align:center;padding:32px'><h2>Koneksi Terputus</h2><p>Aed Studio Apk | AEDKACRUT</p></body></html>"
+        or "<!doctype html><html><body style='font-family:sans-serif;text-align:center;padding:32px'><h2>Koneksi Terputus</h2><p>Aed Studio Apk</p></body></html>"
     ).encode("utf-8")
     splash_b64 = payload.get("splashPngBase64", "")
     bundle_files = payload.get("bundleFiles", [])
@@ -938,7 +938,7 @@ def build_apk(payload_json_path: str, output_apk_path: str):
             default_idx = (
                 "<!DOCTYPE html><html><body style='font-family:sans-serif;text-align:center;padding:32px'>"
                 f"<h2>{cfg.get('appName', 'AedKacrut')}</h2>"
-                "<p>Aed Studio Apk | AEDKACRUT</p></body></html>"
+                "<p>Aed Studio Apk</p></body></html>"
             ).encode("utf-8")
             apk_entries.append(("assets/www/index.html", default_idx, True))
 

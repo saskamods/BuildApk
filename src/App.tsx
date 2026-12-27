@@ -62,7 +62,7 @@ const SECTION_TITLES: Record<WorkspaceSection, string> = {
   projects: 'Manajemen Proyek Tersimpan — Aed Studio Apk',
   guides: 'Panduan & Dokumentasi Developer Android Web — Aed Studio Apk',
   faq: 'Pusat Bantuan & Tanya Jawab (FAQ) — Aed Studio Apk',
-  about: 'Tentang Kami — Aed Studio Apk | AEDKACRUT',
+  about: 'Tentang Kami — Aed Studio Apk',
   privacy: 'Kebijakan Privasi (Privacy Policy) — Aed Studio Apk',
   terms: 'Syarat & Ketentuan Layanan — Aed Studio Apk',
   disclaimer: 'Penafian Resmi (Disclaimer) — Aed Studio Apk',

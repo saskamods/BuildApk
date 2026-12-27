@@ -148,7 +148,7 @@ export function LegalTrustSection({
         <article className="aed-ai-surface rounded-2xl p-5 sm:p-7 space-y-6">
           <header className="pb-5 border-b border-slate-100 space-y-2">
             <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900">
-              Tentang Aed Studio Apk | AEDKACRUT
+              Tentang Aed Studio Apk
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
               Platform rekayasa Web-ke-APK Android berbasis peramban yang dirancang
@@ -229,7 +229,7 @@ export function LegalTrustSection({
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
               <div>
                 <span className="text-slate-500">Nama Layanan:</span>{' '}
-                <strong>Aed Studio Apk | AEDKACRUT</strong>
+                <strong>Aed Studio Apk</strong>
               </div>
               <div>
                 <span className="text-slate-500">Situs Resmi:</span>{' '}
@@ -572,7 +572,7 @@ export function LegalTrustSection({
             </h2>
             <p>
               Seluruh kode antarmuka platform, desain sistem, dokumentasi panduan,
-              dan logo <strong>Aed Studio Apk | AEDKACRUT</strong> dilindungi oleh
+              dan logo <strong>Aed Studio Apk</strong> dilindungi oleh
               hak cipta milik pengelola. Sementara itu, hak cipta atas konten situs
               web target, logo aplikasi yang Anda unggah, serta paket APK hasil
               konfigurasi sah Anda sepenuhnya tetap menjadi milik Anda atau pemberi
@@ -634,7 +634,7 @@ export function LegalTrustSection({
             </h1>
             <p className="text-slate-600">
               Pernyataan penafian teknis, merek dagang, dan tanggung jawab konten
-              untuk pengguna layanan <strong>Aed Studio Apk | AEDKACRUT</strong>.
+              untuk pengguna layanan <strong>Aed Studio Apk</strong>.
             </p>
           </header>
 
@@ -711,7 +711,7 @@ export function LegalTrustSection({
                 Hubungi Kami (Contact & Support Center)
               </h1>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Tim <strong>Aed Studio Apk | AEDKACRUT</strong> siap membantu
+                Tim <strong>Aed Studio Apk</strong> siap membantu
                 pertanyaan teknis konversi APK, konsultasi fitur, kemitraan iklan,
                 maupun laporan kebijakan dan hak cipta.
               </p>

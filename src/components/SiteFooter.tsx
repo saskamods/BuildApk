@@ -235,13 +235,13 @@ export function SiteFooter({
             Aed Studio Apk
           </a>
           <div className="text-[11px] text-center sm:text-right">
-            © 2026{' '}
+            @ {new Date().getFullYear()}{' '}
             <a
               href="/"
               onClick={handleNavLink('identity')}
               className="font-semibold text-slate-700 hover:text-blue-700 transition-colors"
             >
-              Aed Studio Apk
+              Aed Studio Creative
             </a>{' '}
             | All rights reserved
           </div>

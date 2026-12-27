@@ -517,7 +517,7 @@ export function BuildExportModal({
 
         <div className="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-2">
           <div className="text-[11px] text-slate-500 truncate">
-            © 2026{' '}
+            @ {new Date().getFullYear()}{' '}
             <a
               href="/"
               onClick={(e) => {
@@ -526,7 +526,7 @@ export function BuildExportModal({
               }}
               className="font-semibold text-blue-700 hover:underline"
             >
-              Aed Studio Apk
+              Aed Studio Creative
             </a>{' '}
             | All rights reserved
           </div>
