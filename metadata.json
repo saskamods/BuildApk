@@ -1,0 +1,6 @@
+{
+  "name": "Aed Studio Apk",
+  "description": "Studio konversi Web ke APK Android modern yang ringan dan ramah RAM dengan kompilasi APK langsung di browser, tanda tangan kriptografis RSA-2048 (v1 + v2 + v3), Target SDK Android terbaru, kustomisasi Ikon & Splash Screen, pengunduh semua jenis file, monetisasi iklan AdMob, dan mode CBT Kiosk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
